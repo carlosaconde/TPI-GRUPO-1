@@ -15,7 +15,7 @@
 	<cstdlib>
 	<ctime>
 
-1762999953 source:c:\users\carlo\onedrive\escritorio\tpi--grupo1\tpi\definicionfunciones.cpp
+1763000576 source:c:\users\carlo\onedrive\escritorio\tpi--grupo1\tpi\definicionfunciones.cpp
 	"rlutil.h"
 	<iostream>
 	<cstdlib>
@@ -23,14 +23,14 @@
 	"encabezadoFunciones.h"
 	"dibujarDados.h"
 
-1762999397 source:c:\users\carlo\onedrive\escritorio\tpi--grupo1\tpi\main.cpp
+1763039090 source:c:\users\carlo\onedrive\escritorio\tpi--grupo1\tpi\main.cpp
 	"rlutil.h"
 	<iostream>
 	<cstdlib>
-	<ctime>
 	"encabezadoFunciones.h"
 	"creditos.h"
 	"pantallaSalir.h"
+	"menu.h"
 
 1762922151 c:\users\carlo\onedrive\escritorio\tpi--grupo1\tpi\encabezadofunciones.h
 	<iostream>
@@ -68,4 +68,15 @@
 	<iostream>
 
 1762999277 c:\users\carlo\onedrive\escritorio\tpi--grupo1\tpi\pantallasalir.h
+
+1763039011 c:\users\carlo\onedrive\escritorio\tpi--grupo1\tpi\menu.h
+
+1763039194 source:c:\users\carlo\onedrive\escritorio\tpi--grupo1\tpi\menu.cpp
+	"rlutil.h"
+	<iostream>
+	<cstdlib>
+	<ctime>
+	"encabezadoFunciones.h"
+	"creditos.h"
+	"pantallaSalir.h"
 
